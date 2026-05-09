@@ -1,0 +1,17 @@
+# Data
+/data/
+data/
+.data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Databricks
+.databricks/
